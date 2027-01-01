@@ -4,5 +4,18 @@
   "createdAt": "2027-01-01T16:07:58.093Z",
   "filename": "0ebe589a-1194-4f2e-a29a-d3608c1347ed.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "2f4c2bf4-421f-4933-b3e5-2ec408aca02e",
+      "role": "user",
+      "content": "mujhe ek uv INSTRUMENTS pe detail information animated video bnao or principal ky h phir sample leke source se light kaise cuvette se pass hui or detector ne kaise capture kiya",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2027-01-01T16:11:31.040Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
